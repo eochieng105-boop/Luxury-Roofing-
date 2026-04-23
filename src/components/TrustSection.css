@@ -1,0 +1,147 @@
+.trust-section {
+  padding: 0;
+  margin-top: -60px;
+  position: relative;
+  z-index: 10;
+}
+
+.trust-card {
+  background: var(--color-bg-white);
+  border-radius: 12px;
+  padding: 40px 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  box-shadow: var(--shadow-lg);
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.trust-rating {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.stars {
+  display: flex;
+  gap: 4px;
+}
+
+.rating-number {
+  font-family: var(--font-heading);
+  font-size: 40px;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.rating-count {
+  font-size: 14px;
+  color: var(--color-text-muted);
+}
+
+.trust-divider {
+  width: 1px;
+  height: 80px;
+  background: linear-gradient(to bottom, transparent, #ddd, transparent);
+}
+
+.trust-phrases {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  flex: 1;
+  justify-content: center;
+}
+
+.trust-phrase {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--color-bg-alt);
+  padding: 10px 18px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text);
+  transition: var(--transition);
+}
+
+.trust-phrase:hover {
+  background: var(--color-primary);
+  color: var(--color-bg-white);
+}
+
+.phrase-icon {
+  color: var(--color-secondary);
+  flex-shrink: 0;
+}
+
+.trust-phrase:hover .phrase-icon {
+  color: var(--color-secondary);
+}
+
+.trust-badge {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 24px;
+  background: linear-gradient(135deg, rgba(201, 169, 98, 0.1), rgba(201, 169, 98, 0.05));
+  border: 1px solid rgba(201, 169, 98, 0.3);
+  border-radius: 8px;
+}
+
+.badge-icon {
+  width: 48px;
+  height: 48px;
+}
+
+.badge-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.badge-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--color-text-muted);
+}
+
+.badge-count {
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+@media (max-width: 968px) {
+  .trust-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 32px 24px;
+  }
+
+  .trust-divider {
+    width: 80%;
+    height: 1px;
+  }
+
+  .trust-phrases {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .trust-phrases {
+    gap: 10px;
+  }
+
+  .trust-phrase {
+    padding: 8px 14px;
+    font-size: 13px;
+  }
+}
